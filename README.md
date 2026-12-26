@@ -117,4 +117,6 @@ Users are responsible for complying with applicable radio regulations and operat
 
 The original NapoRF hardware designs are licensed under the **CERN Open Hardware Licence Version 2 — Weakly Reciprocal (CERN-OHL-W-2.0)**. See [LICENSE](LICENSE) for the full terms and [NOTICE](NOTICE) for attribution and source location requirements.
 
-The separate CC BY 4.0 licence for general project documentation is planned but has not yet been applied. Third-party materials, including Bruce firmware, retain their respective licences.
+General project documentation, including this README, is licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See [LICENSE-docs](LICENSE-docs) and [NOTICE](NOTICE) for the full terms and attribution information. Hardware design materials, including design documentation distributed as part of the hardware source, remain covered by CERN-OHL-W-2.0.
+
+Third-party materials, including Bruce firmware, retain their respective licences. Any future original software will carry a separately specified licence.
