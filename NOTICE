@@ -6,11 +6,17 @@ https://github.com/anapo/NapoRF
 
 The original hardware design files, including schematics, PCB designs and mechanical designs, are licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0). See LICENSE for the full terms.
 
-SPDX-License-Identifier: CERN-OHL-W-2.0
+Hardware design licence (SPDX identifier): CERN-OHL-W-2.0
 
 Source Location:
 https://github.com/anapo/NapoRF
 
 In accordance with Section 4.1 of the CERN-OHL-W-2.0, the Source Location must be visibly and securely displayed on the product, its packaging, or its accompanying documentation.
 
-Third-party materials retain their respective licences. General documentation and any future software are subject to their separately specified licences.
+General project documentation, including README.md, is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE-docs for the full terms.
+
+Documentation licence (SPDX identifier): CC-BY-4.0
+Licence URL: https://creativecommons.org/licenses/by/4.0/
+Attribution: NapoRF by anapo — https://github.com/anapo/NapoRF
+
+Hardware design documentation distributed as part of the hardware source remains under CERN-OHL-W-2.0. Third-party materials retain their respective licences. Any future original software will carry a separately specified licence.
